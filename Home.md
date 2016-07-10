@@ -12,10 +12,17 @@ Ruby y SQLite3 se encuentran instalados en la máquina virtual.
 Se instaló Rails sin problema ejecuntando "gem install rails".
 ![](http://i.imgur.com/WCgcSaM.png?1)
 
-# Crear una aplicación llamada blog.
+# Crear una aplicación llamada blog
 
 Se creó la nueva aplicación mediante la ejecución del comando "rails new blog"
 ![](http://i.imgur.com/ipHyZx4.png)
 
 ![](http://i.imgur.com/f4r46bJ.png)
 
+# Iniciar el Servidor Web
+
+Al intentar arrancar el servidor web se mostró un error indicando que no se contaba con alguna gema que pudiera ejecutar JavaScript.
+![](http://i.imgur.com/9mLRN3U.png)
+
+Se procedió a instalar la gema therubyracer.
+![](http://i.imgur.com/XhyiuQ9.png)
