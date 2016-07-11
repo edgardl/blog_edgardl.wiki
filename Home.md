@@ -47,3 +47,23 @@ Se hizo el mapeo para que se llame al controlador "Welcome" cuando se llame a la
 
 Funcionó a la perfección.
 ![](http://i.imgur.com/tpmP9wv.png)
+
+# Ejecutando
+
+Se modificó config/routes.rb
+![](http://i.imgur.com/LmLYxyC.png)
+
+# Trabajo de campo
+
+Se hicieron las modificaciones necesarias para que la ruta, el controlador y la acción funcionaran juntas.
+![](http://i.imgur.com/JYbKYEK.png)
+
+# La primera forma
+
+Aunque la forma ya carga, el botón aún no funciona.
+![](http://i.imgur.com/L1LNa5Q.png)
+
+# Mostrando articulos
+
+Ahora finalmente se puede utilizar la forma y el botón.
+![](http://i.imgur.com/vkJVYn1.png)
