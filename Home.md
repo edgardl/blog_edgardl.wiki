@@ -32,7 +32,7 @@ Esta vez se pudo iniciar el servidor web sin problema.
 
 ![](http://i.imgur.com/POt1J2o.png)
 
-# 4. Decir "Hola", Rails
+# 4. Decir "Hello, Rails"
 
 Se ejecutó "rails generate controller Welcome index".
 ![](http://i.imgur.com/0b8CunW.png)
