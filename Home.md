@@ -26,3 +26,8 @@ Al intentar arrancar el servidor web se mostró un error indicando que no se con
 
 Se procedió a instalar la gema therubyracer.
 ![](http://i.imgur.com/XhyiuQ9.png)
+
+Esta vez se pudo iniciar el servidor web sin problema.
+![](http://i.imgur.com/K8gqjOO.png)
+
+![](http://i.imgur.com/POt1J2o.png)
