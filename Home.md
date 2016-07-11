@@ -97,4 +97,25 @@ Se agregó una opción que permite borrar artículos.
 
 ![](http://i.imgur.com/Jt36ubU.png)
 
-# Agregando un segundo modelo a la aplicación
+# Agregando un segundo modelo a la aplicación - Agregar comentarios
+
+Se generó un nuevo modelo para comentarios mediante el comando "rails generate model Comment commenter:string body:text article:references"
+![](http://i.imgur.com/rRpbwVE.png)
+
+# Generando un nuevo controlador
+
+Ahora que se creó un nuevo modelo para comentarios, fue necesario generar un nuevo controlador.
+![](http://i.imgur.com/DJKJZi6.png)
+
+Después de algunos cambios, ahora es posible agregar comentarios.
+![](http://i.imgur.com/y2iNKpa.png)
+
+# Borrando comentarios
+
+Se hicieron los ajustes necesarios para poder eliminar comentarios.
+![](http://i.imgur.com/fQkLnuZ.png)
+
+# Seguridad
+
+Se hicieron los cambios para que sólo usuarios autenticados puedan tener acceso a las diferentes acciones.
+![](http://i.imgur.com/Qt5wQxS.png)
