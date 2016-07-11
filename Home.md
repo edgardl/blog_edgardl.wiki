@@ -67,3 +67,20 @@ Aunque la forma ya carga, el botón aún no funciona.
 
 Ahora finalmente se puede utilizar la forma y el botón.
 ![](http://i.imgur.com/vkJVYn1.png)
+
+# Enlistando todos los articulos
+
+Funcionó a la perfección.
+![](http://i.imgur.com/8jPpDXo.png)
+
+# Agregando links
+
+Los links se agregaron sin problema.
+![](http://i.imgur.com/elUBW1k.png)
+
+![](http://i.imgur.com/3wmC1lZ.png)
+
+# Agregando validación
+
+No se pueden agregar artículos sin título.
+![](http://i.imgur.com/SEQe8NM.png)
