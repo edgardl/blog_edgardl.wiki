@@ -84,3 +84,17 @@ Los links se agregaron sin problema.
 
 No se pueden agregar artículos sin título.
 ![](http://i.imgur.com/SEQe8NM.png)
+
+# Editando articulos
+
+Se agregaron links que permiten la edición de los artículos.
+![](http://i.imgur.com/WETmOlH.png)
+
+# Borrando artículos
+
+Se agregó una opción que permite borrar artículos.
+![](http://i.imgur.com/12rklc5.png)
+
+![](http://i.imgur.com/Jt36ubU.png)
+
+# Agregando un segundo modelo a la aplicación
